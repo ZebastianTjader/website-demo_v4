@@ -1,0 +1,112 @@
+/* Navigationsmeny */
+.nav {
+    /* Typsnitt för navigationslänkarna */
+    font-family: 'Courier New', Courier, monospace;
+    /* Länkarna centreras i mitten*/
+    text-align: center;
+}
+
+/* Knappar */
+.button {
+    /* Blå bakgrundsfärg på knapparna */
+    background-color: rgb(22, 22, 192);
+    /* Vit färg på länktexten */
+    color: white;
+    /* Inre utfyllnad runt texten */
+    padding: 5px;
+    /* Yttre marginal mellan knapparna */
+    margin: 2px;
+    /* Rundade hörn på knapparna */
+    border-radius: 10px;
+    /* Tar bort understrykning på länktexten */
+    text-decoration: none;
+}
+
+/* Väljer en färg för hela webbsidan */
+body {
+    /* Ljudgrå färg på hela webbsidan */
+    background-color: #f5f5f5;
+    /* Tar bort standardmarginaler som webbläsaren eventuellt lägger på */
+    margin: 0;
+}
+
+/* Webbsidans huvudrubrik */
+.name {
+    /* Typsnitt för webbplatsens huvudnamn */
+    font-family: 'Courier New', Courier, monospace;
+    /* Texten centreras i mitten */
+    text-align: center;
+    /* Svart titel */
+    color: black;
+}
+
+/* Skapakonto-formulär */
+.skapakonto {
+    /* Typsnitt för skapa konto-formuläret*/
+    font-family: Arial, Helvetica, sans-serif;
+    /* En ljussvart ram runt formulärboxen */
+    border: 2px solid #333;
+    /* Inre utfyllnad */
+    padding: 20px;
+    /* Rundade hörn */
+    border-radius: 8px;
+    /* Anger en maximal bredd */
+    max-width: 600px;
+    /* Centrerar formulärboxen automatisk horisontellt */
+    margin: auto;
+    /* Ljusgrå bakgrund */
+    background-color: #f9f9f9;
+}
+
+/* Sektionsrubriker */
+.rubrik {
+    /* Typsnitt för sektionsrubriker */
+    font-family: 'Courier New', Courier, monospace;
+    /* Grå färg på sektionsrubriker */
+    color: #2e2e2e;
+    /* Skapar en svart linje över rubriken */
+    border-top: 1px solid black;
+    /* Yttre marginal för avstånd */
+    margin: 10px;
+}
+
+/* Anropar samtliga rubriker med h1- och h2-format */
+h1,
+h2 {
+    /* Lägger till extra marginal uppåt */
+    margin-top: 20px;
+    /* Lite utfyllnad till vänster */
+    padding-left: 5px;
+}
+
+/* Användarvillkoren */
+h5 {
+    /* Typsnitt för användarvillkoren */
+    font-family: 'Times New Roman', Times, serif;
+    /* Färg på användarvillkoren */
+    color: lightcoral;
+}
+
+/* Visar det skapade kontot */
+.resultat_style {
+    /* Skapar avstånd ovanför resultatet, i syfte att det inte ligger för nära header */
+    margin-top: 10px;
+    /* Ger luft mellan innehållet och webbsidan  */
+    padding: 10px;
+}
+
+/* Footer */
+.footer {
+    /* Typsnitt för footer */
+    font-family: 'Courier New', Courier, monospace;
+    /* Blå färg på texten */
+    color: blue;
+    /* Inre utfyllnad */
+    padding: 5px;
+    /* Yttre marginal */
+    margin: 2px;
+    /* Texten centreras i mitten*/
+    text-align: center;
+    /* En svart linje över fotern */
+    border-top: 1px solid black;
+}

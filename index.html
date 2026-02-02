@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <!-- Dokumentets teckenkodning -->
+    <meta charset="UTF-8">
+    <!-- Gör sidan responsiv på olika skärmstorlekar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titel på webbsidan som visas i webbläsarfliken -->
+    <title>Universitetet Framtid - Skapa konto</title>
+    <!-- Favicon: En liten ikon i webbläsarfliken -->
+    <link rel="icon" type="image/x-icon" href="images/universitetet_framtid.png">
+    <!-- Kopplar in CSS-stilfilen -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!-- Webbsidans namn högst upp -->
+        <div class="name">
+            <h1>Universitet Framtid</h1>
+        </div>
+        <!-- Navigationsmeny med länkar till andra webbsidor -->
+        <div class="nav">
+            <a href="" class="button">Hem</a>
+            <a href="index.html" class="button">Skapa konto</a>
+            <a href="" class="button">Om oss</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Huvudrubrik för att skapa ett konto -->
+        <div id="rubrik" class="rubrik">
+            <h1>Skapa ett konto:</h1>
+        </div>
+
+        <!-- Formulär för att skapa ett konto -->
+        <div class="skapakonto">
+            <form id="registreringsform">
+                <!-- Sektion för användarens personliga information -->
+                <h2>Om dig:</h2>
+                <!-- Användarens förnamn -->
+                <label for="fornamn">Förnamn:</label>
+                <input type="text" id="fornamn" name="fornamn" placeholder="Ange ditt förnamn" required>
+                <br>
+                <br>
+                <!-- Användarens efternamn -->
+                <label for="efternamn">Efternamn:</label>
+                <input type="text" id="efternamn" name="efternamn" placeholder="Ange ditt efternamn" required>
+                <br>
+                <br>
+                <!-- Användarens ålder -->
+                <label for="age">Ålder:</label>
+                <input type="number" id="age" name="age" placeholder="Ange din ålder i år" required>
+
+
+                <!-- Radio-knappar för kön -->
+                <p>Vilket kön identifierar du dig som?</p>
+                <input type="radio" id="man" name="kon" value="man" required>
+                <label for="man">Man</label>
+                <br>
+                <input type="radio" id="kvinna" name="kon" value="kvinna" required>
+                <label for="kvinna">Kvinna</label>
+                <br>
+                <input type="radio" id="annat" name="kon" value="annat" required>
+                <label for="annat">Annat</label>
+                <br>
+
+                <!-- Sektion för användaruppgifter -->
+                <h2>Användaruppgifter:</h2>
+                <!-- Användarens e-postadress -->
+                <label for="epost">E-postadress:</label>
+                <input type="email" id="epost" name="epost" placeholder="namn@exempel.com" required>
+                <br>
+                <br>
+                <!-- Användarens telefonnummer -->
+                <label for="telefonnummer">Telefonnummer:</label>
+                <input type="tel" id="telefonnummer" name="telefonnummer" placeholder="0701234567" required>
+                <br>
+                <br>
+
+                <!-- Sektion för kontouppgifter -->
+                <h2>Kontaktuppgifter:</h2>
+                <!-- Användarens valda användarnamn -->
+                <label for="anvandarnamn">Användarnamn:</label>
+                <input type="text" id="anvandarnamn" placeholder="Ange ett användarnamn" required>
+                <br>
+                <br>
+                <!-- Användarens valda lösenord -->
+                <label for="losenord">Lösenord:</label>
+                <input type="password" id="losenord" placeholder="Ange ett lösenord" required>
+                <br>
+                <br>
+                <!-- Säkerställer att användarens tididiga inskrivna lösenord stämmer överens med det 
+                 bekräftande lösenordet som använderen skriver in -->
+                <label for="bekrafta_losenord">Bekräfta ditt valda lösenord:</label>
+                <input type="password" id="bekrafta_losenord" placeholder="Bekräfta ditt lösenord" required>
+                <br>
+                <br>
+
+                <!-- Dropdown för att välja universitetsprogram -->
+                <fieldset>
+                    <legend>Vilket universitetsprogram går du på?</legend>
+                    <select name="universitetsprogram" id="universitetsprogram" required>
+                        <option value="">Välj universitetsprogram</option>
+                        <option value="teknik">Teknik</option>
+                        <option value="it">IT</option>
+                        <option value="ekonomi">Ekonomi</option>
+                        <option value="design">Design</option>
+                    </select>
+                </fieldset>
+
+                <!-- Sektion för villkor -->
+                <h2>Villkor:</h2>
+                <h5>När du skapar ett universitetskonto på Universitet Framtid godkänner du att lämna
+                    korrekta personuppgifter och att dessa behandlas enligt gällande dataskyddslagstiftning. Kontot är
+                    personligt och får endast användas för studierelaterade ändamål och du ansvarar själv för att skydda
+                    dina inloggningsuppgifter. Universitetet kan vid missbruk stänga av ditt konto och garanterar
+                    inte att alla digitala tjänster alltid fungerar. Villkoren kan ändras och kontot kan avslutas när
+                    studierna är avslutade eller vid längre tids inaktivitet.</h5>
+
+                <!-- Checkbox för villkor -->
+                <input type="checkbox" id="villkor">
+                <label for="villkor">Jag accepterar villkoren</label>
+                <br>
+                <br>
+                <!-- En knapp för att skicka formuläret -->
+                <button type="submit">Skapa konto</button>
+                <!-- En knapp för att nollställa formuläret -->
+                <button type="reset">Nollställ</button>
+            </form>
+        </div>
+
+        <!-- Visar resultatet när användaren har skickat in kontouppgifterna -->
+        <div class="resultat_style">
+            <div id="resultat"></div>
+        </div>
+
+        <!-- Kopplar in JavaScriptet -->
+        <script src="script.js"></script>
+    </main>
+
+    <!-- Sidfot med copyright och kontaktinformation -->
+    <footer>
+        <div class="footer">
+            <p>Copyright © 2026 Universitetet Framtid. Alla rättigheter förbehålls.</p>
+            <p>Kontakt: info@universitetet_framtid.se | Tel: 08-123 45 67</p>
+            <p>Följ oss på sociala medier för senaste nyheter på Universitetet Framtid.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
